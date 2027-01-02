@@ -1,0 +1,982 @@
+[
+  {
+    "id": "j30",
+    "code": "J30",
+    "name": "Puppy 4-Paw Sofa Caddy",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "A thoughtful handmade gift for anyone who loses things 🐶",
+    "url": "https://annahandmade.com/products/puppy-sofa-caddy-with-4-paw-pockets-crochet-pattern-pdf-dog-armrest-organizer-couch-remote-holder-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j30-puppy-4-paw-sofa-caddy.jpg",
+    "search": "j30 j30 puppy 4-paw sofa caddy tháng 01 mới túi treo tay vịn cún 4 ngăn chân thang01 top9 best sellers",
+    "order": 0
+  },
+  {
+    "id": "j29",
+    "code": "J29",
+    "name": "Sleeping Cat Sofa Organizer",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Everything on your sofa finally has its own cozy spot! 🐾🛋️",
+    "url": "https://annahandmade.com/products/sleeping-cat-sofa-organizer-crochet-pattern-pdf-armrest-caddy-with-cat-face-pockets-and-cup-holder-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j29-sleeping-cat-sofa-organizer.jpg",
+    "search": "j29 j29 sleeping cat sofa organizer tháng 01 mới túi treo tay vịn sofa mèo ngủ 3 túi khay cốc thang01 top9 best sellers",
+    "order": 1
+  },
+  {
+    "id": "j28",
+    "code": "J28",
+    "name": "Climbing Vine Beanie",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Everyone asks where I bought this 3D embossed leaf beanie! 🌿🧶",
+    "url": "https://annahandmade.com/products/crochet-hat-pattern-climbing-vine-sculptural-embossed-beanie?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j28-climbing-vine-beanie.jpg",
+    "search": "j28 j28 climbing vine beanie tháng 01 mới mũ len lá nổi 3d dây leo xanh ngọc thang01 top9 best sellers",
+    "order": 2
+  },
+  {
+    "id": "j27",
+    "code": "J27",
+    "name": "Curly Pigtail Wig Hat",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Found the cutest dusty-pink crochet pigtail wig with a lilac bow! 🎀🧶",
+    "url": "https://annahandmade.com/products/curly-pigtail-wig-hat-crochet-pattern-pdf-dusty-pink-ringlet-hair-beanie-with-lilac-bow-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j27-curly-pigtail-wig-hat.jpg",
+    "search": "j27 j27 curly pigtail wig hat tháng 01 mới mũ tóc giả xoăn hai bên hồng đất nơ tím thang01 top9 best sellers",
+    "order": 3
+  },
+  {
+    "id": "j26",
+    "code": "J26",
+    "name": "Crochet Santa Hat",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "The thickest textured Santa hat you'll ever crochet! 🎅🧶",
+    "url": "https://annahandmade.com/products/crochet-santa-hat-pattern?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j26-crochet-santa-hat.jpg",
+    "search": "j26 j26 crochet santa hat tháng 01 mới mũ ông già noel len dày quà giáng sinh thang01 top9 best sellers",
+    "order": 4
+  },
+  {
+    "id": "j25",
+    "code": "J25",
+    "name": "Y2K Star Beanie",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Everyone stopped me for this Y2K crochet star beanie! ⭐🧶",
+    "url": "https://annahandmade.com/products/y2k-star-beanie-crochet-pattern-pdf-ribbed-colorwork-star-hat-us-terms-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j25-y2k-star-beanie.jpg",
+    "search": "j25 j25 y2k star beanie tháng 01 mới mũ len ngôi sao y2k street style thang01 top9 best sellers",
+    "order": 5
+  },
+  {
+    "id": "j24",
+    "code": "J24",
+    "name": "Long Yarn Dreadlock Wig",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "No salon needed — extra-long lilac boho dreads made of yarn! 💜🧶",
+    "url": "https://annahandmade.com/products/long-yarn-dreadlock-wig-crochet-pattern-extra-long-twisted-yarn-hair-handmade-crochet-wig-diy-pattern-boho-costume-wig-digital-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j24-long-yarn-dreadlock-wig.jpg",
+    "search": "j24 j24 long yarn dreadlock wig tháng 01 mới tóc giả len xoắn dài tím lilac boho lễ hội thang01 top9 best sellers",
+    "order": 6
+  },
+  {
+    "id": "j23",
+    "code": "J23",
+    "name": "Striped Cleopatra Yarn Wig",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "POV: Picking a new striped bob hairstyle made of yarn! 💙🧶",
+    "url": "https://annahandmade.com/products/cleopatra-bob-wig-crochet-pattern-colorful-yarn-wig-pattern-handmade-crochet-hair-hat-striped-bob-wig-unique-cosplay-wig-tutorial?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j23-striped-cleopatra-yarn-wig.jpg",
+    "search": "j23 j23 striped cleopatra yarn wig tháng 01 mới tóc giả bob sọc xanh coban kem tiệm tóc len thang01 top9 best sellers",
+    "order": 7
+  },
+  {
+    "id": "j22",
+    "code": "J22",
+    "name": "Yarn Bob Wig",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Would you shop at an all-crochet wig boutique?! 🌼🧶",
+    "url": "https://annahandmade.com/products/yarn-bob-wig-crochet-pattern-pdf-video-tutorial-colorful-fringe-bob-with-bangs-and-flower-accent-handmade-costume-accessory-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j22-yarn-bob-wig.jpg",
+    "search": "j22 j22 yarn bob wig tháng 01 mới tiệm tóc giả len bob tua rua hoa cúc thang01 top9 best sellers",
+    "order": 8
+  },
+  {
+    "id": "j21",
+    "code": "J21",
+    "name": "Curly Wig with Rose",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Crocheted her birthday fairy wig — bouncy sage curls & a 3D rose! 🌹🧶",
+    "url": "https://annahandmade.com/products/curly-wig-with-rose-crochet-pattern-pdf-bouncy-yarn-curls-cosplay-wig-diy-costume-hair-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j21-curly-wig-with-rose.jpg",
+    "search": "j21 j21 curly wig with rose tháng 01 mới tóc giả len xoăn xanh rêu hoa hồng 3d thang01 top9 best sellers",
+    "order": 9
+  },
+  {
+    "id": "j20",
+    "code": "J20",
+    "name": "Cat Ear Earflap Hat",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Chunky cat-ear earflap hat with braided tassels! 🐱🧶",
+    "url": "https://annahandmade.com/products/cat-ear-earflap-hat-crochet-pattern-pdf-video-tutorial-ribbed-kitty-hat-with-braided-ties-beads-and-tassels-handmade-winter-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j20-cat-ear-earflap-hat.jpg",
+    "search": "j20 j20 cat ear earflap hat tháng 01 mới mũ len tai mèo dây tết tua rua tím pastel thang01 top9 best sellers",
+    "order": 10
+  },
+  {
+    "id": "j19",
+    "code": "J19",
+    "name": "Dragon Scale Bolero",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Ombre dragon-scale bell sleeves — every scale crocheted! 🐉🖤",
+    "url": "https://annahandmade.com/products/dragon-scale-bolero-crochet-pattern-pdf-gothic-bell-sleeve-shrug-in-crocodile-stitch-sizes-s-to-l-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j19-dragon-scale-bolero.jpg",
+    "search": "j19 j19 dragon scale bolero tháng 01 mới áo khoác lửng vảy rồng đen tím tay loe ren đen rule #13 #14 thang01 top9 best sellers",
+    "order": 11
+  },
+  {
+    "id": "j18",
+    "code": "J18",
+    "name": "Dusty Rose Braided Wig",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Dreamy dusty-rose braids & tiny crochet daisies! 🌸🧶",
+    "url": "https://annahandmade.com/products/dusty-rose-braided-yarn-wig-crochet-pattern-pdf-long-braids-with-fringe-and-flowers-costume-hairpiece-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j18-dusty-rose-braided-wig.jpg",
+    "search": "j18 j18 dusty rose braided wig tháng 01 mới mũ tóc tết hồng đất hoa cúc nhỏ rule #13 #14 thang01 top9 best sellers",
+    "order": 12
+  },
+  {
+    "id": "j17",
+    "code": "J17",
+    "name": "Golden Floral Updo Wig",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Golden braids, forehead ringlets & crochet roses! 🌹🧶",
+    "url": "https://annahandmade.com/products/golden-floral-updo-braided-wig-crochet-pattern-pdf-yarn-hair-costume-hat-with-ringlets-and-roses-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j17-golden-floral-updo-wig.jpg",
+    "search": "j17 j17 golden floral updo wig tháng 01 mới mũ tóc tết vàng hoa hồng lọn xoăn trán rule #13 #14 thang01 top9 best sellers",
+    "order": 13
+  },
+  {
+    "id": "j16",
+    "code": "J16",
+    "name": "High Bun Spiral Curl Wig",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Sculptural high bun & bouncing spiral curls — all crochet! 🧶✨",
+    "url": "https://annahandmade.com/products/high-bun-spiral-curl-wig-hat-crochet-pattern-pdf-multicolor-yarn-hair-beanie-adult-sizes-s-to-l-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j16-high-bun-spiral-curl-wig.jpg",
+    "search": "j16 j16 high bun spiral curl wig tháng 01 mới mũ tóc búi cao xoăn lò xo địa trung hải rule #13 #14 thang01 top9 best sellers",
+    "order": 14
+  },
+  {
+    "id": "j15",
+    "code": "J15",
+    "name": "Magical Wizard Hat",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "A crinkled wizard hat with a sculpted face — all crochet! 🧙✨",
+    "url": "https://annahandmade.com/products/magical-wizard-hat-crochet-pattern-pdf-fantasy-witch-hat-with-face-halloween-costume-wizard-cosplay-crochet-hat-digital-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j15-magical-wizard-hat.jpg",
+    "search": "j15 j15 magical wizard hat tháng 01 mới mũ phù thủy có mặt nhăn thư viện cổ điển rule #13 #14 thang01 top9 best sellers",
+    "order": 15
+  },
+  {
+    "id": "j14",
+    "code": "J14",
+    "name": "Yarn Hair Beanie",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Bad hair day? Crochet your own bob hairstyle! 🧡💜",
+    "url": "https://annahandmade.com/products/yarn-hair-beanie-crochet-pattern-pdf-video-tutorial-winter-hat-with-attached-orange-purple-yarn-hair-and-bangs-costume-gift-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j14-yarn-hair-beanie.jpg",
+    "search": "j14 j14 yarn hair beanie tháng 01 mới mũ tóc len cam tím xanh cổ vịt woolumi rule #13 thang01 top9 best sellers",
+    "order": 16
+  },
+  {
+    "id": "j13",
+    "code": "J13",
+    "name": "Patchwork Granny Cardigan",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": true,
+    "hook": "Vintage train-trip granny square cardigan — handmade! 🧶🚂",
+    "url": "https://annahandmade.com/products/ginny-weasley-inspired-cardigan-crochet-pattern-pdf-harry-potter-granny-square-sweater-hbo-series-inspired?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j13-patchwork-granny-cardigan.jpg",
+    "search": "j13 j13 patchwork granny cardigan tháng 01 mới áo cardigan granny square retro tàu hỏa thang01 top9 best sellers",
+    "order": 17
+  },
+  {
+    "id": "j10",
+    "code": "J10",
+    "name": "Granny Square Cardigan",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Can you believe this cardigan is handmade? 🧶✨",
+    "url": "https://annahandmade.com/products/granny-square-cardigan-crochet-pattern-colorful-retro-patchwork-pdf?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j10-granny-square-cardigan.jpg",
+    "search": "j10 j10 granny square cardigan tháng 01 mới áo cardigan retro patchwork học woolumi 56k thang01 top9 best sellers",
+    "order": 18
+  },
+  {
+    "id": "ny10",
+    "code": "NY10",
+    "name": "Little Sheep Ornament",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Curly little 2027 sheep charm with gold bell 🐑",
+    "url": "https://annahandmade.com/products/little-sheep-ornament-crochet-pattern-pdf-year-of-the-goat-christmas-tree-hanging-sheep-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny10-little-sheep-ornament.jpg",
+    "search": "ny10 ny10 little sheep ornament tết năm mới 2027 tông wool cream tet 2027 & new year",
+    "order": 19
+  },
+  {
+    "id": "09",
+    "code": "#09",
+    "name": "Cleopatra Bob Wig",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Chunky striped Cleopatra bob — all crochet! 🖤💗",
+    "url": "https://annahandmade.com/products/cleopatra-bob-wig-crochet-pattern-pdf-video-tutorial-striped-ribbed-bob-with-scalloped-bangs-handmade-costume-accessory-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/09-cleopatra-bob-wig.jpg",
+    "search": "#09 09 cleopatra bob wig tóc bob cleopatra sọc đen hồng mẫu người top9 best sellers",
+    "order": 20
+  },
+  {
+    "id": "v05",
+    "code": "V05",
+    "name": "Crochet Kissing Couple",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Kissing crochet dolls + red heart balloons 🎈❤️",
+    "url": "https://annahandmade.com/products/crochet-kissing-couple-pattern-amigurumi-wedding-couple-crochet-valentine-dolls-romantic-couple-crochet-pdf-pattern?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/v05-crochet-kissing-couple.jpg",
+    "search": "v05 v05 crochet kissing couple valentine tình yêu tông romantic peach valentine valentine's day",
+    "order": 21
+  },
+  {
+    "id": "02",
+    "code": "#02",
+    "name": "Striped Cat Pillow",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Googly eyes + chunky stripes = sofa joy 🐾",
+    "url": "https://annahandmade.com/products/striped-cat-pillow-crochet-pattern-pdf-video-tutorial-cute-rectangle-cat-cushion-with-googly-eyes-handmade-home-decor-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/02-striped-cat-pillow.jpg",
+    "search": "#02 02 striped cat pillow stripe cat pillow gối mèo sọc top9 best sellers",
+    "order": 22
+  },
+  {
+    "id": "v03",
+    "code": "V03",
+    "name": "Granny Square Heart Scarf",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Red hearts inside airy cream granny squares ❤️✨",
+    "url": "https://annahandmade.com/products/crochet-heart-scarf-pattern-granny-square-heart-scarf-romantic-crochet-scarf-valentine-scarf-pattern-pdf-crochet-tutorial?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/v03-granny-square-heart-scarf.jpg",
+    "search": "v03 v03 granny square heart scarf valentine tình yêu tông cherry cream valentine valentine's day",
+    "order": 23
+  },
+  {
+    "id": "j11",
+    "code": "J11",
+    "name": "Striped Bob Wig Hat",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Can you believe this hair hat is handmade? 🧶🌸",
+    "url": "https://annahandmade.com/products/striped-bob-wig-hat-crochet-pattern-pdf-video-tutorial-multicolor-yarn-wig-with-flowers-curly-tendrils-costume-accessory-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j11-striped-bob-wig-hat.jpg",
+    "search": "j11 j11 striped bob wig hat tháng 01 mới mũ tóc bob sọc hoa 3d top 15 #8 học woolumi 68k thang01 top9 best sellers",
+    "order": 24
+  },
+  {
+    "id": "j12",
+    "code": "J12",
+    "name": "Curly Bob Wig Hat",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Can you believe these curls are all crochet? 💜🧶",
+    "url": "https://annahandmade.com/products/curly-bob-wig-hat-crochet-pattern-pdf-video-tutorial-plum-lilac-wavy-yarn-wig-short-curly-hair-hat-costume-accessory-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j12-curly-bob-wig-hat.jpg",
+    "search": "j12 j12 curly bob wig hat tháng 01 mới mũ tóc bob xoăn tím lilac top 15 #2 thang01 top9 best sellers",
+    "order": 25
+  },
+  {
+    "id": "ny01",
+    "code": "NY01",
+    "name": "Boho Goat Ornament",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Tiny no-sew goat charm for Lunar New Year 2027 🐐",
+    "url": "https://annahandmade.com/products/boho-goat-ornament-crochet-pattern-pdf-no-sew-embroidered-goat-bag-charm-2027-symbol-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny01-boho-goat-ornament.jpg",
+    "search": "ny01 ny01 boho goat ornament tết năm mới 2027 tông boho cream tet 2027 & new year",
+    "order": 26
+  },
+  {
+    "id": "v07",
+    "code": "V07",
+    "name": "Crochet Heart Mittens",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Giant heart hand-warmer for holding hands ❤️🧤",
+    "url": "https://annahandmade.com/products/crochet-heart-mittens-pattern-heart-shaped-crochet-hand-warmer-winter-mittens-pdf-pattern-matching-crochet-set-video-tutorial?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/v07-crochet-heart-mittens.jpg",
+    "search": "v07 v07 crochet heart mittens valentine tình yêu tông crimson snow valentine valentine's day",
+    "order": 27
+  },
+  {
+    "id": "03",
+    "code": "#03",
+    "name": "Baby Bear Crochet Set",
+    "price": "$15.99",
+    "priceNum": 15.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Tiny bear ears, wood buttons & matching booties 🧸",
+    "url": "https://annahandmade.com/products/baby-bear-crochet-set-pattern-pdf-hooded-cardigan-beanie-booties-newborn-to-24-months-5-languages?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/03-baby-bear-crochet-set.jpg",
+    "search": "#03 03 baby bear crochet set set gấu em bé top9 best sellers",
+    "order": 28
+  },
+  {
+    "id": "v01",
+    "code": "V01",
+    "name": "Crochet Bear Couple",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Two sweet bears sharing one chunky red heart 🧸❤️",
+    "url": "https://annahandmade.com/products/crochet-bear-couple-pattern-amigurumi-teddy-bears-with-heart-cute-valentine-bear-crochet-pattern-romantic-love-gift-pdf-tutorial?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/v01-crochet-bear-couple.jpg",
+    "search": "v01 v01 crochet bear couple valentine tình yêu tông rose blush valentine valentine's day",
+    "order": 29
+  },
+  {
+    "id": "ny02",
+    "code": "NY02",
+    "name": "Peek-a-Boo Coin Sack Goat",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Pull the cord & a lucky goat peeks out! 🧧🐐",
+    "url": "https://annahandmade.com/products/peek-a-boo-coin-sack-goat-crochet-pattern-pdf-lunar-new-year-amigurumi-intermediate-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny02-peek-a-boo-coin-sack-goat.jpg",
+    "search": "ny02 ny02 peek-a-boo coin sack goat tết năm mới 2027 tông blossom pink tet 2027 & new year",
+    "order": 30
+  },
+  {
+    "id": "06",
+    "code": "#06",
+    "name": "Crochet Cat Sofa Organizer",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Lost the remote again? This cat guards it 🐾",
+    "url": "https://annahandmade.com/products/crochet-cat-sofa-organizer-pattern-pdf-cat-armrest-caddy-with-pockets-crochet-couch-organizer-cute-cat-home-decor-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/06-crochet-cat-sofa-organizer.jpg",
+    "search": "#06 06 crochet cat sofa organizer mèo xanh trắng để sofa top9 best sellers",
+    "order": 31
+  },
+  {
+    "id": "v02",
+    "code": "V02",
+    "name": "Chunky Heart Motif Scarf",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "3D chunky hearts all down this winter scarf ❤️🧣",
+    "url": "https://annahandmade.com/products/crochet-heart-scarf-pattern-chunky-heart-motif-scarf-romantic-winter-crochet-scarf-handmade-heart-scarf-pdf-pattern-crochet-tutorial?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/v02-chunky-heart-motif-scarf.jpg",
+    "search": "v02 v02 chunky heart motif scarf valentine tình yêu tông ruby wine valentine valentine's day",
+    "order": 32
+  },
+  {
+    "id": "05",
+    "code": "#05",
+    "name": "Easy Mobius Poncho",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "One twisted loop, cozy all winter ✨🧶",
+    "url": "https://annahandmade.com/products/easy-mobius-poncho-crochet-pattern-pdf-video-tutorial-twisted-mesh-wrap-shawl-with-crossover-front-handmade-cozy-winter-accessory-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/05-easy-mobius-poncho.jpg",
+    "search": "#05 05 easy mobius poncho áo choàng mobius xanh mẫu người top9 best sellers",
+    "order": 33
+  },
+  {
+    "id": "ny04",
+    "code": "NY04",
+    "name": "Fire Goat Lunar New Year Bundle",
+    "price": "$19.99",
+    "priceNum": 19.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "10 Lunar New Year crochet patterns in 1 bundle! 🐐🏮",
+    "url": "https://annahandmade.com/products/fire-goat-lunar-new-year-crochet-pattern-bundle-pdf-10-designs-in-2-sizes-chinese-new-year-decor-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny04-fire-goat-lunar-new-year-bundle.jpg",
+    "search": "ny04 ny04 fire goat lunar new year bundle tết năm mới 2027 tông imperial red gold tet 2027 & new year",
+    "order": 34
+  },
+  {
+    "id": "04",
+    "code": "#04",
+    "name": "3-in-1 Long Leg Cat",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Wait for the tiny pink toe beans! 🐾🧶",
+    "url": "https://annahandmade.com/products/3-in-1-long-leg-cat-crochet-pattern-pdf-video-tutorial-calico-cat-black-cat-gray-tabby-amigurumi-cute-stuffed-animal-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/04-3-in-1-long-leg-cat.jpg",
+    "search": "#04 04 3-in-1 long leg cat long leg cat mèo chân dài top9 best sellers",
+    "order": 35
+  },
+  {
+    "id": "ny09",
+    "code": "NY09",
+    "name": "Happy New Year Chair Cover",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Festive New Year chair cover with pom-poms 🎉",
+    "url": "https://annahandmade.com/products/happy-new-year-chair-back-cover-crochet-pattern-pdf-midnight-clock-and-pom-pom-holiday-chair-slipcover?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny09-happy-new-year-chair-cover.jpg",
+    "search": "ny09 ny09 happy new year chair cover tết năm mới 2027 tông pine & berry tet 2027 & new year",
+    "order": 36
+  },
+  {
+    "id": "ny03",
+    "code": "NY03",
+    "name": "2027 Poinsettia Wall Hanging",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Raised 2027 New Year wall banner with bells 🔔✨",
+    "url": "https://annahandmade.com/products/happy-new-year-2027-poinsettia-wall-hanging-crochet-pattern-pdf-banner-with-bells-and-stars-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny03-2027-poinsettia-wall-hanging.jpg",
+    "search": "ny03 ny03 2027 poinsettia wall hanging tết năm mới 2027 tông festive red gold tet 2027 & new year",
+    "order": 37
+  },
+  {
+    "id": "ny08",
+    "code": "NY08",
+    "name": "NYE Midnight Table Runner",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Black, gold & ivory NYE table runner 🥂✨",
+    "url": "https://annahandmade.com/products/new-years-eve-table-runner-crochet-pattern-pdf-black-and-gold-midnight-clock-fireworks-and-champagne-glasses?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny08-nye-midnight-table-runner.jpg",
+    "search": "ny08 ny08 nye midnight table runner tết năm mới 2027 tông tuxedo gold tet 2027 & new year",
+    "order": 38
+  },
+  {
+    "id": "01",
+    "code": "#01",
+    "name": "Spiral Curly Crochet Wig",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Chunky purple crochet curls that bounce! 💜🧶",
+    "url": "https://annahandmade.com/products/spiral-curly-crochet-wig-pattern-pdf-long-ringlet-yarn-wig-for-costumes-and-cosplay?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/01-spiral-curly-crochet-wig.jpg",
+    "search": "#01 01 spiral curly crochet wig tóc xoăn tím top9 best sellers",
+    "order": 39
+  },
+  {
+    "id": "ny06",
+    "code": "NY06",
+    "name": "2027 New Year Garland",
+    "price": "$15.99",
+    "priceNum": 15.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Sparkling 2027 countdown garland for NYE 🎆",
+    "url": "https://annahandmade.com/products/2027-new-year-garland-crochet-pattern-pdf-navy-and-gold-window-banner-with-clock-stars-and-fireworks?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny06-2027-new-year-garland.jpg",
+    "search": "ny06 ny06 2027 new year garland tết năm mới 2027 tông midnight gold tet 2027 & new year",
+    "order": 40
+  },
+  {
+    "id": "ny05",
+    "code": "NY05",
+    "name": "2027 Gnome & Bottle Cover",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "2027 gnome + matching champagne bottle cozy 🍾🥂",
+    "url": "https://annahandmade.com/products/2027-new-year-gnome-and-bottle-cover-crochet-pattern-pdf-burgundy-and-gold-champagne-sleeve-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny05-2027-gnome-bottle-cover.jpg",
+    "search": "ny05 ny05 2027 gnome & bottle cover tết năm mới 2027 tông burgundy gold tet 2027 & new year",
+    "order": 41
+  },
+  {
+    "id": "ny07",
+    "code": "NY07",
+    "name": "Midnight Countdown Crown",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Midnight blue crochet crown for NYE 2027 👑✨",
+    "url": "https://annahandmade.com/products/midnight-countdown-party-crown-crochet-pattern-pdf-new-year-celestial-crown-with-roman-numeral-clock?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/ny07-midnight-countdown-crown.jpg",
+    "search": "ny07 ny07 midnight countdown crown tết năm mới 2027 tông celestial navy tet 2027 & new year",
+    "order": 42
+  },
+  {
+    "id": "08",
+    "code": "#08",
+    "name": "2027 New Year Snowman Set",
+    "price": "$15.99",
+    "priceNum": 15.99,
+    "cats": [
+      "top9",
+      "tet"
+    ],
+    "catLabel": "2027 & new year",
+    "isNew": false,
+    "hook": "Four little snowmen ready for 2027! ☃️✨",
+    "url": "https://annahandmade.com/products/2027-new-year-snowman-crochet-pattern-pdf-four-amigurumi-snowmen-with-gold-numbers-holiday-shelf-decor-instant-download?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/08-2027-new-year-snowman-set.jpg",
+    "search": "#08 08 2027 new year snowman set người tuyết 2027 năm mới top9 tet 2027 & new year",
+    "order": 43
+  },
+  {
+    "id": "v06",
+    "code": "V06",
+    "name": "Valentine Couple Frame",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Cute couple holding hands in a 3D frame ❤️🎈",
+    "url": "https://annahandmade.com/products/crochet-valentine-couple-pattern-amigurumi-love-dolls-crochet-heart-balloon-couple-cute-handmade-wedding-gift-pdf-pattern?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/v06-valentine-couple-frame.jpg",
+    "search": "v06 v06 valentine couple frame valentine tình yêu tông blush ivory valentine valentine's day",
+    "order": 44
+  },
+  {
+    "id": "j01",
+    "code": "J01",
+    "name": "Crochet Balaclava",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "thang01",
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Hood, neck warmer & face cover in one balaclava 🧣❄️",
+    "url": "https://annahandmade.com/products/crochet-balaclava-pattern-pdf-ribbed-hooded-cowl-with-face-cover-sage-green-winter-scarf-hood-adult-ski-hood-us-crochet-terms?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j01-crochet-balaclava.jpg",
+    "search": "j01 j01 crochet balaclava tháng 01 mới tông sage winter thang01 top9 best sellers",
+    "order": 45
+  },
+  {
+    "id": "j02",
+    "code": "J02",
+    "name": "Heart Cat and Bunny",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "top9",
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Chunky heart kitty with a navy striped tail 💙🐾",
+    "url": "https://annahandmade.com/products/heart-cat-and-bunny-crochet-pattern-pdf-video-tutorial-heart-shaped-cat-amigurumi-pillow-with-striped-tail-handmade-love-gift-diy?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j02-heart-cat-and-bunny.jpg",
+    "search": "j02 j02 heart cat and bunny tháng 01 mới tông navy blush thang01 top9 valentine valentine's day",
+    "order": 46
+  },
+  {
+    "id": "j04",
+    "code": "J04",
+    "name": "Crochet Heart Wreath",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Mini crochet hearts forming a 'Love' wreath ❤️🎀",
+    "url": "https://annahandmade.com/products/crochet-heart-wreath-pattern-valentine-love-heart-wall-decor-handmade-crochet-heart-garland-romantic-home-decoration?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j04-crochet-heart-wreath.jpg",
+    "search": "j04 j04 crochet heart wreath tháng 01 mới tông rose love thang01 valentine valentine's day",
+    "order": 47
+  },
+  {
+    "id": "j03",
+    "code": "J03",
+    "name": "Daisy Meadow Crochet Scarf",
+    "price": "$15.99",
+    "priceNum": 15.99,
+    "cats": [
+      "thang01"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Airy daisy lace scarf with dangling blooms 🌼🌿",
+    "url": "https://annahandmade.com/products/daisy-meadow-crochet-scarf-pattern-floral-lace-scarf-pdf-video-tutorial-diy-kit?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j03-daisy-meadow-crochet-scarf.jpg",
+    "search": "j03 j03 daisy meadow crochet scarf tháng 01 mới tông daisy ivory thang01 best sellers",
+    "order": 48
+  },
+  {
+    "id": "j05",
+    "code": "J05",
+    "name": "Chunky Crochet Heart Pillow",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "thang01",
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Squishy chunky heart pillows for your couch ❤️🤍",
+    "url": "https://annahandmade.com/products/chunky-crochet-heart-pillow-pattern-handmade-heart-cushion-pdf-valentine-heart-pillow-crochet-pattern?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j05-chunky-crochet-heart-pillow.jpg",
+    "search": "j05 j05 chunky crochet heart pillow tháng 01 mới tông velvet red thang01 valentine valentine's day",
+    "order": 49
+  },
+  {
+    "id": "j06",
+    "code": "J06",
+    "name": "Crochet Valentine Heart Table Runner",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01",
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Crimson heart table runner with cute tassels ❤️✨",
+    "url": "https://annahandmade.com/products/crochet-valentine-heart-table-runner-pattern-heart-shaped-table-decor-handmade-crochet-table-runner-romantic-home-decor-valentine-gift?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j06-crochet-valentine-heart-table-runner.jpg",
+    "search": "j06 j06 crochet valentine heart table runner tháng 01 mới tông crimson cream thang01 valentine valentine's day",
+    "order": 50
+  },
+  {
+    "id": "j07",
+    "code": "J07",
+    "name": "Cat Scarf",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Two smiling kitties at each scarf end! 🐱🧣",
+    "url": "https://annahandmade.com/products/cat-scarf-crochet-pattern-pdf-beginner-friendly?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j07-cat-scarf.jpg",
+    "search": "j07 j07 cat scarf tháng 01 mới tông dove gray cat thang01 best sellers",
+    "order": 51
+  },
+  {
+    "id": "j08",
+    "code": "J08",
+    "name": "Fox Sofa Arm Organizer",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "This cozy fox keeps your remote on the sofa 🦊🛋️",
+    "url": "https://annahandmade.com/products/fox-sofa-arm-organizer-crochet-pattern-pdf-video-tutorial-2-pocket-couch-caddy-diy-woodland-home-decor?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j08-fox-sofa-arm-organizer.jpg",
+    "search": "j08 j08 fox sofa arm organizer tháng 01 mới tông rust fox thang01 best sellers",
+    "order": 52
+  },
+  {
+    "id": "j09",
+    "code": "J09",
+    "name": "Sleeping Tabby Book Sleeve",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "thang01"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "Book sleeve + sleeping tabby + paw bookmark 📚🐱",
+    "url": "https://annahandmade.com/products/crochet-book-sleeve-pattern-with-sleeping-tabby-bookmark-pdf-video-tutorial-diy-kit?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/j09-sleeping-tabby-book-sleeve.jpg",
+    "search": "j09 j09 sleeping tabby book sleeve tháng 01 mới tông ginger booktok thang01 best sellers",
+    "order": 53
+  },
+  {
+    "id": "07",
+    "code": "#07",
+    "name": "Bob Wig Hat",
+    "price": "$13.99",
+    "priceNum": 13.99,
+    "cats": [
+      "top9"
+    ],
+    "catLabel": "best sellers",
+    "isNew": false,
+    "hook": "A crochet bob wig hat with a sunny flower 🌼",
+    "url": "https://annahandmade.com/products/bob-wig-hat-crochet-pattern-pdf-cute-crochet-hair-hat-with-side-swept-bangs-flower-accent-novelty-wig-cap-cosplay-accessory?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/07-bob-wig-hat.jpg",
+    "search": "#07 07 bob wig hat tóc hồng đỏ hoa vàng mẫu người top9 best sellers",
+    "order": 54
+  },
+  {
+    "id": "v04",
+    "code": "V04",
+    "name": "Valentine Heart Tree",
+    "price": "$11.99",
+    "priceNum": 11.99,
+    "cats": [
+      "valentine"
+    ],
+    "catLabel": "valentine's day",
+    "isNew": false,
+    "hook": "Mini heart photo frames on a cozy love tree ❤️🌳",
+    "url": "https://annahandmade.com/products/valentine-heart-tree-crochet-pattern-amigurumi-love-tree-crochet-heart-photo-frame-romantic-valentines-day-decor-pdf-pattern-video-tutorial?sca_ref=13024581.EK3oJjbEGXKRYX5",
+    "thumb": "./assets/v04-valentine-heart-tree.jpg",
+    "search": "v04 v04 valentine heart tree valentine tình yêu tông warm rose valentine valentine's day",
+    "order": 55
+  }
+]
